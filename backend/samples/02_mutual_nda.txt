@@ -1,0 +1,27 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement is made effective as of January 15, 2026 between Bluepeak Robotics Corp. ("Bluepeak") and Cedar Lane Capital Partners LP ("Cedar Lane").
+
+1. Purpose
+The parties wish to evaluate a potential investment transaction (the "Purpose") and may disclose Confidential Information to each other for that Purpose.
+
+2. Confidential Information
+"Confidential Information" means non-public business, technical, and financial information disclosed by either party, whether oral, written, or electronic.
+
+3. Obligations
+The receiving party shall use Confidential Information solely for the Purpose and shall not disclose it to any third party without prior written consent.
+
+4. Exclusions
+Obligations do not apply to information that is publicly available, already known to the receiving party, or independently developed.
+
+5. Term
+This Agreement remains in effect for two (2) years from the effective date. Confidentiality obligations survive for three (3) years after expiration.
+
+6. Remedies
+Each party acknowledges that unauthorized disclosure may cause irreparable harm and that the disclosing party may seek injunctive relief.
+
+7. Governing Law
+This Agreement shall be governed by the laws of the State of New York.
+
+8. Miscellaneous
+This Agreement contains the entire agreement of the parties concerning its subject matter and may be amended only in writing.

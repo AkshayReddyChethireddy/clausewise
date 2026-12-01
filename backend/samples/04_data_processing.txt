@@ -1,0 +1,31 @@
+DATA PROCESSING AGREEMENT
+
+This Data Processing Agreement (the "DPA") is entered into as of October 1, 2026 between Lumen Health Systems, Inc. ("Controller") and Arcwell Cloud Services LLC ("Processor").
+
+1. Scope
+1.1 Processor processes personal data on behalf of Controller in connection with the hosting services agreement between the parties (the "Main Agreement").
+
+2. Processing Instructions
+2.1 Processor shall process personal data only on documented instructions from Controller.
+
+3. Security
+3.1 Processor shall implement appropriate technical and organizational measures, including encryption of personal data at rest and in transit.
+
+4. Sub-processors
+4.1 Processor may engage sub-processors with thirty (30) days' prior notice to Controller, and Controller may object on reasonable grounds.
+
+5. Breach Notification
+5.1 Processor shall notify Controller of any personal data breach without undue delay and in any event within seventy-two (72) hours of becoming aware of it.
+
+6. Term and Termination
+6.1 This DPA remains in force for as long as Processor processes personal data under the Main Agreement.
+6.2 Upon termination, Processor shall delete or return all personal data within thirty (30) days.
+
+7. Liability
+7.1 Each party's aggregate liability under this DPA is subject to the limitation of liability in the Main Agreement, which is capped at two times (2x) the fees paid in the prior twelve (12) months.
+
+8. Confidentiality
+8.1 Processor shall ensure that persons authorized to process personal data are bound by confidentiality obligations.
+
+9. Governing Law
+9.1 This DPA is governed by the laws of the State of California.

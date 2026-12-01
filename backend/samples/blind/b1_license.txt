@@ -1,0 +1,21 @@
+SOFTWARE LICENSE AGREEMENT
+
+This Software License Agreement is dated June 2, 2026, between Meridian Data Tools, Inc. ("Licensor") and Oakridge County Credit Union ("Licensee").
+
+§ 1 License Grant
+Licensor grants Licensee a perpetual, non-exclusive license to install and use the Software at Licensee's facilities.
+
+§ 2 Fees
+Licensee shall pay the license fee within sixty (60) calendar days of delivery.
+
+§ 3 Term
+This Agreement continues until terminated under § 4.
+
+§ 4 Termination
+Licensor may terminate this Agreement if Licensee breaches § 1 and fails to cure within thirty (30) days.
+
+§ 5 Liability
+Licensor's liability shall not exceed the greater of $50,000 or the fees paid under this Agreement.
+
+§ 6 Governing Law
+Washington law governs this Agreement.

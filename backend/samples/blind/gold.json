@@ -1,0 +1,53 @@
+{
+  "b1_license.txt": {
+    "parties": ["Meridian Data Tools, Inc.", "Oakridge County Credit Union"],
+    "effective_date": "2026-06-02",
+    "governing_law": "Washington",
+    "initial_term_months": null,
+    "auto_renewal": false,
+    "renewal_notice_days": null,
+    "payment_net_days": 60,
+    "convenience_notice_days": null,
+    "liability_cap": {"kind": "amount", "amount": 50000},
+    "risks": ["LONG_PAYMENT_TERMS", "MISSING_CONFIDENTIALITY"],
+    "clause_types": {"Fees": "payment", "Term": "term", "Termination": "termination", "Liability": "liability", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "Is the license permanent?", "heading": "License Grant"},
+      {"q": "What is the most the licensor can owe us?", "heading": "Liability"}
+    ]
+  },
+  "b2_staffing_sow.txt": {
+    "parties": ["Copperline Manufacturing LLC", "Atlas Talent Partners Inc."],
+    "effective_date": "2026-11-03",
+    "governing_law": "Ohio",
+    "initial_term_months": 9,
+    "auto_renewal": true,
+    "renewal_notice_days": 7,
+    "payment_net_days": 30,
+    "convenience_notice_days": 5,
+    "liability_cap": null,
+    "risks": ["SHORT_RENEWAL_NOTICE"],
+    "clause_types": {"Fees": "payment", "Term": "term", "Termination": "termination", "Confidentiality": "confidentiality", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "What is the hourly rate?", "heading": "Fees"},
+      {"q": "How many engineers does the supplier provide?", "heading": "Deliverables"}
+    ]
+  },
+  "b3_one_way_nda.txt": {
+    "parties": ["Halcyon Therapeutics, Inc.", "Dr. Priya Raman"],
+    "effective_date": "2026-12-01",
+    "governing_law": "Massachusetts",
+    "initial_term_months": 60,
+    "auto_renewal": false,
+    "renewal_notice_days": null,
+    "payment_net_days": null,
+    "convenience_notice_days": null,
+    "liability_cap": {"kind": "uncapped"},
+    "risks": ["UNCAPPED_LIABILITY"],
+    "clause_types": {"Confidential Information": "confidentiality", "Duration": "term", "Liability": "liability", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "Can the recipient publish the research?", "heading": "Use"},
+      {"q": "How long does the confidentiality last?", "heading": "Duration"}
+    ]
+  }
+}

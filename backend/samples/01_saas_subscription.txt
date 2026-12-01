@@ -1,0 +1,41 @@
+SOFTWARE AS A SERVICE SUBSCRIPTION AGREEMENT
+
+This Software as a Service Subscription Agreement (the "Agreement") is entered into as of March 1, 2026 (the "Effective Date") by and between Northwind Analytics, Inc., a Delaware corporation ("Provider"), and Harbor Freight Logistics LLC, a Massachusetts limited liability company ("Customer").
+
+1. Definitions
+1.1 "Services" means the hosted analytics platform described in the applicable Order Form.
+1.2 "Customer Data" means all data submitted by Customer to the Services.
+
+2. Subscription and Access
+2.1 Subject to this Agreement, Provider grants Customer a non-exclusive, non-transferable right to access the Services during the Subscription Term.
+2.2 Customer shall not reverse engineer, resell, or sublicense the Services.
+
+3. Fees and Payment
+3.1 Customer shall pay the annual subscription fee of $48,000 set forth in the Order Form.
+3.2 Invoices are due net 30 days from the invoice date. Late amounts accrue interest at 1.0% per month.
+
+4. Term and Renewal
+4.1 The initial term of this Agreement is twelve (12) months from the Effective Date.
+4.2 This Agreement will automatically renew for successive one-year terms unless either party gives written notice of non-renewal at least sixty (60) days before the end of the then-current term.
+
+5. Termination
+5.1 Either party may terminate this Agreement for material breach that remains uncured thirty (30) days after written notice.
+5.2 Customer may terminate this Agreement for convenience upon ninety (90) days' prior written notice.
+
+6. Confidentiality
+6.1 Each party shall protect the other party's Confidential Information using at least reasonable care and shall not disclose it except to employees with a need to know.
+
+7. Data Protection
+7.1 Provider shall process Customer Data only to provide the Services and shall maintain administrative, physical, and technical safeguards consistent with SOC 2 Type II.
+
+8. Limitation of Liability
+8.1 Except for breaches of Section 6, each party's total liability arising out of this Agreement shall not exceed the fees paid or payable by Customer in the twelve (12) months preceding the claim.
+
+9. Indemnification
+9.1 Provider shall defend and indemnify Customer against third-party claims alleging that the Services infringe any United States patent, copyright, or trademark.
+
+10. Governing Law
+10.1 This Agreement is governed by the laws of the Commonwealth of Massachusetts, without regard to its conflict of laws rules.
+
+11. General
+11.1 Neither party may assign this Agreement without the other party's prior written consent, except in connection with a merger or sale of substantially all assets.

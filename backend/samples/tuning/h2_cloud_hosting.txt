@@ -1,0 +1,26 @@
+Cloud Hosting Services Agreement
+
+Effective Date: September 14, 2026
+
+Parties: Orchard Street Bank, N.A. ("Customer") and Polaris Hosting LLC ("Host").
+
+Section 1 - Services
+Host will provide managed hosting for Customer's online banking platform.
+
+Section 2 - Charges
+Customer will be invoiced monthly. All undisputed invoices are payable net 30.
+
+Section 3 - Term
+The Agreement shall have an initial term of two (2) years and shall renew automatically for additional one (1) year terms unless a party delivers notice of non-renewal at least ten (10) days before expiration.
+
+Section 4 - Termination
+Host may terminate this Agreement for convenience upon thirty (30) days' notice. Customer may not terminate this Agreement before the end of the initial term except for Host's uncured material breach.
+
+Section 5 - Limitation of Liability
+Host's total liability shall not exceed the fees paid by Customer during the six (6) months preceding the event giving rise to the claim.
+
+Section 6 - Indemnity
+Customer shall indemnify Host against any and all claims arising out of Customer's use of the services.
+
+Section 7 - Governing Law
+This Agreement is governed by the laws of the State of New Jersey.

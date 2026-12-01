@@ -1,0 +1,104 @@
+{
+  "01_saas_subscription.txt": {
+    "parties": ["Northwind Analytics, Inc.", "Harbor Freight Logistics LLC"],
+    "effective_date": "2026-03-01",
+    "governing_law": "Massachusetts",
+    "initial_term_months": 12,
+    "auto_renewal": true,
+    "renewal_notice_days": 60,
+    "payment_net_days": 30,
+    "convenience_notice_days": 90,
+    "liability_cap": {"kind": "fees", "multiple": 1, "months": 12},
+    "risks": [],
+    "clause_types": {"Fees and Payment": "payment", "Term and Renewal": "term", "Termination": "termination", "Confidentiality": "confidentiality", "Data Protection": "data_protection", "Limitation of Liability": "liability", "Indemnification": "indemnification", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "How much notice is needed to stop the agreement from renewing?", "heading": "Term and Renewal"},
+      {"q": "What security standard does the provider follow for customer data?", "heading": "Data Protection"}
+    ]
+  },
+  "02_mutual_nda.txt": {
+    "parties": ["Bluepeak Robotics Corp.", "Cedar Lane Capital Partners LP"],
+    "effective_date": "2026-01-15",
+    "governing_law": "New York",
+    "initial_term_months": 24,
+    "auto_renewal": false,
+    "renewal_notice_days": null,
+    "payment_net_days": null,
+    "convenience_notice_days": null,
+    "liability_cap": null,
+    "risks": [],
+    "clause_types": {"Confidential Information": "confidentiality", "Term": "term", "Remedies": "remedies", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "How long do the confidentiality obligations survive after the agreement ends?", "heading": "Term"},
+      {"q": "Can the disclosing party get an injunction?", "heading": "Remedies"}
+    ]
+  },
+  "03_vendor_services.txt": {
+    "parties": ["Quillon Payments Corp.", "Redstone Staffing Solutions Inc."],
+    "effective_date": "2026-07-01",
+    "governing_law": "Nevada",
+    "initial_term_months": 36,
+    "auto_renewal": true,
+    "renewal_notice_days": 15,
+    "payment_net_days": 60,
+    "convenience_notice_days": 10,
+    "liability_cap": {"kind": "uncapped"},
+    "risks": ["UNCAPPED_LIABILITY", "SHORT_RENEWAL_NOTICE", "LONG_PAYMENT_TERMS", "ONE_SIDED_TERMINATION", "BROAD_INDEMNITY", "COUNTERPARTY_OWNS_IP", "MISSING_CONFIDENTIALITY"],
+    "clause_types": {"COMPENSATION": "payment", "TERM": "term", "TERMINATION": "termination", "INTELLECTUAL PROPERTY": "ip", "LIABILITY": "liability", "INDEMNIFICATION": "indemnification", "GOVERNING LAW": "governing_law"},
+    "questions": [
+      {"q": "Who owns the code the vendor writes?", "heading": "INTELLECTUAL PROPERTY"},
+      {"q": "When is payment due on invoices?", "heading": "COMPENSATION"}
+    ]
+  },
+  "04_data_processing.txt": {
+    "parties": ["Lumen Health Systems, Inc.", "Arcwell Cloud Services LLC"],
+    "effective_date": "2026-10-01",
+    "governing_law": "California",
+    "initial_term_months": null,
+    "auto_renewal": false,
+    "renewal_notice_days": null,
+    "payment_net_days": null,
+    "convenience_notice_days": null,
+    "liability_cap": {"kind": "fees", "multiple": 2, "months": 12},
+    "risks": [],
+    "clause_types": {"Security": "data_protection", "Sub-processors": "data_protection", "Breach Notification": "data_protection", "Term and Termination": "termination", "Liability": "liability", "Confidentiality": "confidentiality", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "How quickly must a data breach be reported?", "heading": "Breach Notification"},
+      {"q": "Can the processor use subcontractors?", "heading": "Sub-processors"}
+    ]
+  },
+  "05_consulting.txt": {
+    "parties": ["Ferro Biotech, Inc.", "Ashgrove Advisory Group LLC"],
+    "effective_date": "2026-05-20",
+    "governing_law": "Delaware",
+    "initial_term_months": 6,
+    "auto_renewal": false,
+    "renewal_notice_days": null,
+    "payment_net_days": 45,
+    "convenience_notice_days": 30,
+    "liability_cap": {"kind": "amount", "amount": 150000},
+    "risks": [],
+    "clause_types": {"Fees": "payment", "Term": "term", "Termination": "termination", "Confidential Information": "confidentiality", "Ownership of Work Product": "ip", "Limitation of Liability": "liability", "Non-Solicitation": "non_solicitation", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "Can the consultant poach our employees?", "heading": "Non-Solicitation"},
+      {"q": "Who owns the deliverables?", "heading": "Ownership of Work Product"}
+    ]
+  },
+  "06_equipment_lease.txt": {
+    "parties": ["Ironvale Leasing Co.", "Brightwater Clinics PLLC"],
+    "effective_date": "2026-08-10",
+    "governing_law": "Texas",
+    "initial_term_months": 24,
+    "auto_renewal": true,
+    "renewal_notice_days": 90,
+    "payment_net_days": 15,
+    "convenience_notice_days": null,
+    "liability_cap": {"kind": "uncapped"},
+    "risks": ["UNCAPPED_LIABILITY", "ONE_SIDED_TERMINATION", "MISSING_CONFIDENTIALITY"],
+    "clause_types": {"Rent": "payment", "Term": "term", "Termination": "termination", "Liability": "liability", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "Who pays for repairs to the equipment?", "heading": "Maintenance"},
+      {"q": "What is the monthly rent?", "heading": "Rent"}
+    ]
+  }
+}

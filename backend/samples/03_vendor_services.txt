@@ -1,0 +1,31 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into on July 1, 2026 by and between Quillon Payments Corp. ("Client") and Redstone Staffing Solutions Inc. ("Vendor").
+
+ARTICLE 1 - SERVICES
+Vendor will provide software development and QA services described in each Statement of Work.
+
+ARTICLE 2 - COMPENSATION
+2.1 Client will pay Vendor the hourly rates listed in each Statement of Work.
+2.2 Payment is due within sixty (60) days of receipt of a correct invoice.
+
+ARTICLE 3 - TERM
+3.1 This Agreement begins on the effective date and continues for an initial term of thirty-six (36) months.
+3.2 Thereafter this Agreement shall automatically renew for successive twelve (12) month periods unless either party provides notice of non-renewal no less than fifteen (15) days prior to expiration.
+
+ARTICLE 4 - TERMINATION
+4.1 Vendor may terminate this Agreement at any time for any reason upon ten (10) days' written notice.
+4.2 Client may terminate this Agreement only for cause.
+
+ARTICLE 5 - INTELLECTUAL PROPERTY
+5.1 Vendor retains all right, title, and interest in any work product, deliverables, and code created under this Agreement and grants Client a non-exclusive license to use them.
+
+ARTICLE 6 - LIABILITY
+6.1 Client shall be liable for all damages, losses, and costs of any kind arising from its use of the deliverables, without limitation.
+6.2 Vendor's liability shall not exceed $5,000.
+
+ARTICLE 7 - INDEMNIFICATION
+7.1 Client shall indemnify, defend, and hold harmless Vendor from any and all claims, of any nature whatsoever, arising out of or relating to this Agreement.
+
+ARTICLE 8 - GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Nevada.

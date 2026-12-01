@@ -1,0 +1,21 @@
+STATEMENT OF WORK No. 4
+
+This Statement of Work is issued under the Master Agreement and is effective 11/03/2026 between Copperline Manufacturing LLC ("Company") and Atlas Talent Partners Inc. ("Supplier").
+
+1. Deliverables
+Supplier will provide two QA engineers for the Company's ERP migration.
+
+2. Fees
+Company will pay Supplier $95 per hour. Supplier invoices biweekly; invoices are due net 30.
+
+3. Term
+This SOW runs for nine (9) months and shall automatically be extended month to month unless Company gives seven (7) days' notice.
+
+4. Termination
+Company may terminate this SOW for convenience on five (5) business days' notice.
+
+5. Confidentiality
+Supplier personnel shall keep Company information confidential.
+
+6. Governing Law
+This SOW is governed by the laws of the State of Ohio.

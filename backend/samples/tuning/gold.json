@@ -1,0 +1,53 @@
+{
+  "h1_reseller.txt": {
+    "parties": ["Tessellate Software Ltd.", "Granite Peak Distributors, Inc."],
+    "effective_date": "2026-02-03",
+    "governing_law": "Illinois",
+    "initial_term_months": 36,
+    "auto_renewal": true,
+    "renewal_notice_days": 30,
+    "payment_net_days": 45,
+    "convenience_notice_days": 60,
+    "liability_cap": {"kind": "amount", "amount": 100000},
+    "risks": [],
+    "clause_types": {"PRICING AND PAYMENT": "payment", "TERM": "term", "TERMINATION": "termination", "CONFIDENTIALITY": "confidentiality", "LIMITATION OF LIABILITY": "liability", "GOVERNING LAW": "governing_law"},
+    "questions": [
+      {"q": "When do invoices have to be paid?", "heading": "PRICING AND PAYMENT"},
+      {"q": "How can we cancel without a reason?", "heading": "TERMINATION"}
+    ]
+  },
+  "h2_cloud_hosting.txt": {
+    "parties": ["Orchard Street Bank, N.A.", "Polaris Hosting LLC"],
+    "effective_date": "2026-09-14",
+    "governing_law": "New Jersey",
+    "initial_term_months": 24,
+    "auto_renewal": true,
+    "renewal_notice_days": 10,
+    "payment_net_days": 30,
+    "convenience_notice_days": 30,
+    "liability_cap": {"kind": "fees", "multiple": 1, "months": 6},
+    "risks": ["SHORT_RENEWAL_NOTICE", "ONE_SIDED_TERMINATION", "BROAD_INDEMNITY", "MISSING_CONFIDENTIALITY"],
+    "clause_types": {"Charges": "payment", "Term": "term", "Termination": "termination", "Limitation of Liability": "liability", "Indemnity": "indemnification", "Governing Law": "governing_law"},
+    "questions": [
+      {"q": "What happens if the host leaks our data and we sue?", "heading": "Limitation of Liability"},
+      {"q": "How much notice to stop renewal?", "heading": "Term"}
+    ]
+  },
+  "h3_marketing_services.txt": {
+    "parties": ["Saffron Lane Foods Co.", "Bright Ember Creative LLC"],
+    "effective_date": "2026-04-07",
+    "governing_law": "Pennsylvania",
+    "initial_term_months": 12,
+    "auto_renewal": false,
+    "renewal_notice_days": null,
+    "payment_net_days": 30,
+    "convenience_notice_days": 15,
+    "liability_cap": {"kind": "fees", "multiple": 1, "months": 12},
+    "risks": ["COUNTERPARTY_OWNS_IP"],
+    "clause_types": {"FEES": "payment", "TERM AND TERMINATION": "termination", "OWNERSHIP": "ip", "CONFIDENTIALITY": "confidentiality", "LIABILITY": "liability", "LAW": "governing_law"},
+    "questions": [
+      {"q": "Who owns the ads the agency makes?", "heading": "OWNERSHIP"},
+      {"q": "Which state's law applies?", "heading": "LAW"}
+    ]
+  }
+}
